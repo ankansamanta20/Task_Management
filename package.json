@@ -1,0 +1,20 @@
+{
+  "name": "project6",
+  "version": "1.0.0",
+  "description": "manage application",
+  "license": "ISC",
+  "author": "Ankan Samanta",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "test",
+    "start": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
+}

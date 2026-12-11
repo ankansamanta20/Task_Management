@@ -1,0 +1,60 @@
+<%- include('../layout/header.ejs')%>
+<link rel="stylesheet" href="css/homepage.css">
+    </head>
+
+    <body>
+        <nav>
+            <%- include('../layout/navbar.ejs')%>
+        </nav>
+        <main>
+            <section class="home-section text-center">
+                <div class="container">
+                    <div class="welcome-badge">
+                        <i class="bi bi-stars"></i>
+                        <span>Task & Team Workspace</span>
+                    </div>
+
+                    <h1 class="home-title">
+                        Welcome to <span class="highlight">TaskFlow</span>
+                    </h1>
+
+                    <p class="home-subtitle">
+                        Create, view, edit, and manage daily tasks in one place. Keep every assignment organized with clear descriptions, team sizes, and due dates.
+                    </p>
+
+                    <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="#details" class="btn btn-theme-primary">
+                            Get Started <i class="bi bi-arrow-right ms-1"></i>
+                        </a>
+                        <a href="#details" class="btn btn-theme-outline">
+                            View Task
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bottom CTA Section -->
+            <section id="details" class="details-section">
+                <div class="container">
+                    <h2 class="details-heading">Add Task  Details</h2>
+
+                    <a href="/task-form" class="btn btn-details">
+                        Click Here <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+
+                    <p class="details-subtext">
+                        Everything you need in one place, designed to help you succeed.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Bootstrap 5 JS Bundle -->
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        </main>
+        <footer>
+            <%- include('../layout/footer.ejs')%>
+
+        </footer>
+    </body>
+
+    </html>

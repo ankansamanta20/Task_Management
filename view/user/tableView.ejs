@@ -1,0 +1,60 @@
+<%- include('../layout/header.ejs') %>
+    <link rel="stylesheet" href="css/tableview.css">
+    </head>
+
+    <body>
+        <nav>
+            <%- include('../layout/navbar.ejs') %>
+        </nav>
+        <div class="task-table-wrapper">
+            <h2 class="task-table-heading">Task List</h2>
+
+            <% if (data.length> 0) { %>
+                <table class="task-table">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Task Title</th>
+                            <th>Description</th>
+                            <th>No. of Members</th>
+                            <th>Date</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% data.forEach((item, index)=> { %>
+                            <tr>
+                                <td>
+                                    <%= index + 1 %>
+                                </td>
+                                <td>
+                                    <%= item.task_title %>
+                                </td>
+                                <td class="desc-cell">
+                                    <%= item.task_description %>
+                                </td>
+                                <td class="nowrap-cell">
+                                    <%= item.task_members %>
+                                </td>
+                                <td class="nowrap-cell">
+                                    <%= item.task_date %>
+                                </td>
+                                <td class="nowrap-cell">
+                                    <a href="/user/edit/<%= item.task_title%>" class="btn btn-dark button-color">edit</a>
+                                    <a href="/user/delete/<%= item.task_title%>" class="btn btn-dark button-color">delete</a>
+                                </td>
+                            </tr>
+                            <% }) %>
+                    </tbody>
+                </table>
+                <% } else { %>
+                    <p class="empty-message">No tasks available.</p>
+                    <% } %>
+        </div>
+        <footer>
+            <%- include('../layout/footer.ejs') %>
+
+        </footer>
+    </body>
+
+    </html>

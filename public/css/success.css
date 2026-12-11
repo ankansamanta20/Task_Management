@@ -1,0 +1,90 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #F7F7F5;
+  margin: 0;
+  padding: 0;
+}
+
+.success-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 3rem 1rem;
+}
+
+.success-card {
+  background-color: #59574D;
+  color: #ffffff;
+  padding: 3rem 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.success-icon {
+  width: 64px;
+  height: 64px;
+  background-color: #C8D6AF;
+  color: #2B2D24;
+  font-size: 2rem;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.status-badge {
+  display: inline-block;
+  background-color: #E5ECD8;
+  color: #3A3F31;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.85rem;
+  border-radius: 50rem;
+  margin-bottom: 0.85rem;
+}
+
+.success-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #C8D6AF;
+  margin-bottom: 0.65rem;
+}
+
+.success-subtitle {
+  color: #E2E1DC;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Buttons */
+.btn-theme-primary {
+  background-color: #C8D6AF;
+  color: #2B2D24;
+  border: 1px solid #C8D6AF;
+  font-weight: 600;
+  padding: 0.65rem 1.35rem;
+  border-radius: 0.45rem;
+}
+
+.btn-theme-primary:hover {
+  background-color: #B7C79B;
+  border-color: #B7C79B;
+  color: #1F211A;
+}
+
+.btn-theme-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  font-weight: 500;
+  padding: 0.65rem 1.35rem;
+  border-radius: 0.45rem;
+}
+
+.btn-theme-outline:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  color: #ffffff;
+}

@@ -1,0 +1,104 @@
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #F7F7F5;
+  margin: 0;
+  padding: 0;
+}
+
+.form-section {
+  padding: 4.5rem 1rem;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.task-card {
+  background-color: #59574D;
+  color: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.form-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: #E5ECD8;
+  color: #3A3F31;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.3rem 0.85rem;
+  border-radius: 50rem;
+  margin-bottom: 0.85rem;
+}
+
+.form-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #C8D6AF;
+  margin-bottom: 0.35rem;
+}
+
+.form-subtitle {
+  color: #E2E1DC;
+  font-size: 0.92rem;
+  margin-bottom: 0;
+}
+
+.form-label {
+  font-weight: 500;
+  font-size: 0.92rem;
+  color: #F7F7F5;
+  margin-bottom: 0.4rem;
+}
+
+.custom-input {
+  background-color: #F7F7F5;
+  border: 1px solid #45433B;
+  color: #2B2D24;
+  border-radius: 0.45rem;
+  padding: 0.6rem 0.85rem;
+}
+
+.custom-input::placeholder {
+  color: #6C6B64;
+}
+
+.custom-input:focus {
+  background-color: #ffffff;
+  border-color: #C8D6AF;
+  box-shadow: 0 0 0 0.2rem rgba(200, 214, 175, 0.35);
+  color: #2B2D24;
+}
+
+/* Submit & Cancel Buttons */
+.btn-submit {
+  background-color: #C8D6AF;
+  color: #2B2D24;
+  border: 1px solid #C8D6AF;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.45rem;
+}
+
+.btn-submit:hover {
+  background-color: #B7C79B;
+  border-color: #B7C79B;
+  color: #1F211A;
+}
+
+.btn-cancel {
+  background-color: transparent;
+  color: #E2E1DC;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  font-weight: 500;
+  padding: 0.6rem 1.4rem;
+  border-radius: 0.45rem;
+}
+
+.btn-cancel:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  color: #ffffff;
+}
